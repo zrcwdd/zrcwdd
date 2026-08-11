@@ -18,7 +18,7 @@ I enjoy taking an AI system from an idea → prototype → working application, 
 - **AI:** LLM applications, AI agents, prompt engineering, structured outputs
 - **Languages:** Python, JavaScript, SQL
 - **Backend:** Node.js, Express, REST APIs
-- **Frontend:** React
+- **Frontend:** React, HTML, CSS
 - **Data:** Pandas, SQL, Power BI
 - **Databases:** MySQL, MongoDB
 - **Tools:** Git, GitHub, Cursor
@@ -61,6 +61,18 @@ A data analytics project exploring operational logistics data and turning it int
 
 **Stack:** Python · Pandas · SQL · Power BI
 
+## 🌱 From Web Development to AI
+
+I've been building for the web for several years, starting with formal web-development training and gradually moving from simple frontend projects toward full-stack applications, data, and AI.
+
+Some of my older repositories contain projects from my early web-development years — including **tutorial projects, portfolio sites, landing pages, and other frontend experiments**.
+
+I keep these projects public because they document my progression as a developer:
+
+**Web fundamentals → Frontend → Full-stack → Data → AI**
+
+They're older projects and aren't intended to represent my current technical level, but they remain part of my development history.
+
 ## 🧠 Currently Learning
 
 I'm currently deepening my knowledge of:
@@ -83,7 +95,7 @@ Aligarh Muslim University
 
 **Postgraduate Diploma — Business Management**
 
-I've worked across software development, data analysis, and AI, giving me a broad technical foundation that I now want to focus increasingly toward **AI engineering**.
+My background spans software development, data analysis, and AI. I'm now increasingly focused on **AI engineering and building practical AI-powered products**.
 
 ## 🌍 Languages
 
