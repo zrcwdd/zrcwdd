@@ -20,6 +20,7 @@ do AI training and evaluation work.
 | **[Sahal Global Solutions](https://sahalgs.com)** | Brand strategy and identity, domain and business email, and the company's website |
 | **[Portfolio](https://github.com/zrcwdd/portfolio-site)** | A page of working demonstrations in English and Arabic, with 199 automated browser checks |
 | **[MailTrace](https://github.com/zrcwdd/MailTrace)** | An AI agent that diagnoses email delivery problems from live DNS records. Rated Gold at the Kanz AI Hackathon 2026 |
+| **[Arabic reels pipeline](https://github.com/zrcwdd/arabic-reels-pipeline)** | How I make daily Arabic reels with AI help. Building the animation on finished audio took me from one video at a time to three in one go |
 
 ## How I use AI
 
