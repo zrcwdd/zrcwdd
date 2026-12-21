@@ -1,116 +1,42 @@
-# Hi, I'm Ibrahim 👋
+# Ibrahim Ismail
 
-I'm a Computer Applications graduate and AI-focused developer interested in building **reliable, practical AI systems** rather than just generating text.
+**IT & AI Consultant | AI Adoption & Enablement** · Salalah, Oman
 
-My current focus is on **LLM applications, AI agents, retrieval-augmented generation, evaluation, and AI-assisted software development**.
+I help organisations move onto new tools, and help their people use them well.
+That covers the systems underneath (Microsoft 365, email, DNS), the websites and
+dashboards on top, and the guides and support that get a team using them. I also
+evaluate AI model output on contract, so I see where these tools help, where they
+fail and how their work should be checked.
 
-I enjoy taking an AI system from an idea → prototype → working application, then asking the uncomfortable questions:
+**[See my work](https://mywafito.com/work)** ·
+[LinkedIn](https://www.linkedin.com/in/ibrahimismail-it) ·
+[contact@mywafito.com](mailto:contact@mywafito.com)
 
-- Is the output actually correct?
-- What happens when the model is wrong?
-- Can the system explain where its answer came from?
-- How do we make its behavior more deterministic?
-- How do we test and improve it?
+## Selected work
 
-## 🤖 What I'm Working With
+| Project | What I did |
+|---|---|
+| **Microsoft 365 move**, trading and logistics company | Tenant and Exchange Online setup, shared mailboxes, mailbox migration, email security in DNS (SPF, DKIM, DMARC), then a staff manual, templates and day-to-day support |
+| **Shipment dashboard**, same company | Power BI reporting over 49 shipments and 62 containers, and a data dictionary of more than 20 fields so every team reads the records the same way |
+| **[Sahal Global Solutions](https://sahalgs.com)** | Brand strategy and identity, domain and business email, and the company's website |
+| **[Portfolio](https://github.com/zrcwdd/portfolio-site)** | A page of working demonstrations in English and Arabic, with 199 automated browser checks |
+| **[MailTrace](https://github.com/zrcwdd/MailTrace)** | An AI agent that diagnoses email delivery problems from live DNS records. Featured project at the Kanz AI Hackathon |
 
-- **LLMs:** Gemini, Claude, ChatGPT
-- **AI:** LLM applications, AI agents, prompt engineering, structured outputs
-- **Languages:** Python, JavaScript, SQL
-- **Backend:** Node.js, Express, REST APIs
-- **Frontend:** React, HTML, CSS
-- **Data:** Pandas, SQL, Power BI
-- **Databases:** MySQL, MongoDB
-- **Tools:** Git, GitHub, Cursor
+## How I use AI
 
-## 🚀 Featured Projects
+I write the specification, set the rules and the checks, direct the work and
+review the result. Where an AI agent wrote the code, I say so.
 
-### 🤖 MailTrace — AI Diagnostic Agent
+## What I work with
 
-An AI-powered diagnostic agent built with **Gemini API, Node.js, and React**.
+- **Business systems:** Microsoft 365, Exchange Online, Google Workspace, DNS, Cloudflare
+- **Data:** Power BI, Excel, SQL, Python (Pandas)
+- **Web:** HTML, CSS, JavaScript, React, Node.js, Astro
+- **AI:** use-case scoping, prompt design, output evaluation, Claude Code, Cursor
 
-MailTrace reasons over live technical data to diagnose problems and recommend actionable fixes.
+## Background
 
-I worked on:
-
-- Agent workflow design
-- Prompt engineering
-- LLM output evaluation
-- Debugging model reasoning
-- API integration
-- Full-stack implementation
-- Testing and refining behavior
-
-The project was featured as an **AI Showcase Project at the Kanz AI Hackathon**.
-
-**Stack:** React · Node.js · Gemini API · LLMs
-
----
-
-### 🛒 Khutwa — Digital Product & E-commerce Platform
-
-A digital product platform built end-to-end, including the frontend, product workflow, and e-commerce experience.
-
-**Focus:** Product development · Full-stack development · E-commerce
-
----
-
-### 📊 Logistics Analytics
-
-A data analytics project exploring operational logistics data and turning it into dashboards and actionable insights.
-
-**Stack:** Python · Pandas · SQL · Power BI
-
-## 🌱 From Web Development to AI
-
-I've been building for the web for several years, starting with formal web-development training and gradually moving from simple frontend projects toward full-stack applications, data, and AI.
-
-Some of my older repositories contain projects from my early web-development years — including **tutorial projects, portfolio sites, landing pages, and other frontend experiments**.
-
-I keep these projects public because they document my progression as a developer:
-
-**Web fundamentals → Frontend → Full-stack → Data → AI**
-
-They're older projects and aren't intended to represent my current technical level, but they remain part of my development history.
-
-## 🧠 Currently Learning
-
-I'm currently deepening my knowledge of:
-
-- Retrieval-Augmented Generation (RAG)
-- Embeddings and vector search
-- Chunking and retrieval strategies
-- Reranking
-- Structured outputs and tool calling
-- LLM evaluation
-- Guardrails and reliable AI systems
-- Agentic workflows
-
-My goal is to build AI systems that are **useful, testable, grounded, and reliable**.
-
-## 🎓 Background
-
-**BSc Computer Applications**  
-Aligarh Muslim University
-
-**Postgraduate Diploma — Business Management**
-
-My background spans software development, data analysis, and AI. I'm now increasingly focused on **AI engineering and building practical AI-powered products**.
-
-## 🌍 Languages
-
-- Arabic — Native
-- Somali — Native
-- English — C1
-- Hindi — Spoken
-- Urdu — Spoken
-
-## 📫 Connect
-
-- 💼 [LinkedIn](YOUR_LINKEDIN_URL)
-- 🌐 [Portfolio](YOUR_PORTFOLIO_URL)
-- 📧 YOUR_EMAIL
-
----
-
-> **I care less about making an AI system sound intelligent and more about making it reliably useful.**
+- BSc Computer Applications and a Postgraduate Diploma in International Business
+  Management, Aligarh Muslim University
+- AI training and evaluation contracts through micro1 and Mercor
+- Arabic and Somali (native), English (IELTS 7.5), Hindi (spoken)
