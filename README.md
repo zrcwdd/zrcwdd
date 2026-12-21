@@ -16,7 +16,7 @@ do AI training and evaluation work.
 | Project | What I did |
 |---|---|
 | **[Microsoft 365 move](https://github.com/zrcwdd/m365-migration-case-study)**, trading and logistics company | Tenant and Exchange Online setup, shared mailboxes, mailbox migration, email security in DNS (SPF, DKIM, DMARC), then a staff manual for the tracking spreadsheet, Outlook templates and day-to-day support |
-| **Shipment dashboard**, logistics company | Contributed to a shipment dashboard covering 62 containers across 49 shipments. I did not build a booking flow, a driver interface or map functionality |
+| **Shipment dashboard**, logistics company | Contributed to a Power BI shipment dashboard covering 62 containers across 49 shipments. I did not build a booking flow, a driver interface or map functionality |
 | **[Sahal Global Solutions](https://sahalgs.com)** | Brand strategy and identity, domain and business email, and the company's website |
 | **[Portfolio](https://github.com/zrcwdd/portfolio-site)** | A page of working demonstrations in English and Arabic, with 199 automated browser checks |
 | **[MailTrace](https://github.com/zrcwdd/MailTrace)** | An AI agent that diagnoses email delivery problems from live DNS records. Rated Gold at the Kanz AI Hackathon 2026 |
